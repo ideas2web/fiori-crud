@@ -1,0 +1,57 @@
+<mvc:View controllerName="com.myapp.controller.List"
+xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+xmlns:core="sap.ui.core" displayBlock="true">
+<Page id="listPage" title="{i18n>appTitle}">
+<headerContent>
+<Button id="addBtn" text="+ Add Product"
+type="Emphasized" press=".onAdd"/>
+</headerContent>
+<subHeader>
+<Toolbar>
+<SearchField id="searchField" width="300px"
+placeholder="Search..." search=".onSearch"/>
+<ToolbarSpacer/>
+<Select id="sortSelect" change=".onSort">
+<items>
+<core:Item key="ProductName" text="Name"/>
+<core:Item key="Category" text="Category"/>
+<core:Item key="Price" text="Price"/>
+</items>
+</Select>
+</Toolbar>
+</subHeader>
+<content>
+<Table id="productTable"
+items="{path: '/Products', sorter: {path: 'ProductName'}}"
+noDataText="No products found." growing="true">
+<columns>
+<Column width="5rem"><Text text="ID"/></Column>
+<Column><Text text="Product Name"/></Column>
+<Column minScreenWidth="Tablet" demandPopin="true">
+<Text text="Category"/></Column>
+<Column hAlign="End"><Text text="Price"/></Column>
+<Column hAlign="Center"><Text text="Stock"/></Column>
+<Column hAlign="Center" width="9rem">
+<Text text="Actions"/></Column>
+</columns>
+<items>
+<ColumnListItem vAlign="Middle">
+<cells>
+<Text text="{ProductID}"/>
+<Text text="{ProductName}"/>
+<ObjectStatus text="{Category}" state="Information"/>
+<ObjectNumber number="{Price}" unit="USD"/>
+<Text text="{Stock}"/>
+<HBox justifyContent="Center">
+<Button icon="sap-icon://edit"
+type="Transparent" press=".onEdit"/>
+<Button icon="sap-icon://delete"
+type="Reject" press=".onDelete"/>
+</HBox>
+</cells>
+</ColumnListItem>
+</items>
+</Table>
+</content>
+</Page>
+</mvc:View>

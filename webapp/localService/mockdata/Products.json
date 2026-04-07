@@ -1,0 +1,26 @@
+[
+{
+"ProductID": 1,
+"ProductName": "ThinkPad X1 Carbon",
+"Category": "Electronics",
+"Price": 1499.99,
+"Stock": 25,
+"CreatedAt": "/Date(1700000000000)/"
+},
+{
+"ProductID": 2,
+"ProductName": "Ergonomic Desk Chair",
+"Category": "Furniture",
+"Price": 389.00,
+"Stock": 12,
+"CreatedAt": "/Date(1700086400000)/"
+},
+{
+"ProductID": 3,
+"ProductName": "27-inch 4K Monitor",
+"Category": "Electronics",
+"Price": 649.50,
+"Stock": 8,
+"CreatedAt": "/Date(1700172800000)/"
+}
+]
