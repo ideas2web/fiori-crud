@@ -1,4 +1,4 @@
-<mvc:View controllerName="com.myapp.controller.List"
+<mvc:View controllerName="com.myapp.mycrudapp.controller.List"
 xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
 xmlns:core="sap.ui.core" displayBlock="true">
 <Page id="listPage" title="{i18n>appTitle}">

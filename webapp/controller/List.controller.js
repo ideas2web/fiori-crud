@@ -33,7 +33,7 @@ sap.ui.define([
 ) {
     "use strict";
 
-    return Controller.extend("com.myapp.controller.List", {
+    return Controller.extend("com.myapp.mycrudapp.controller.List", {
 
         // ─────────────────────────────────────────────────────────────
         // LIFECYCLE

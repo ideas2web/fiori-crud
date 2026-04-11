@@ -1,11 +1,16 @@
 sap.ui.define(
-    ["sap/suite/ui/generic/template/lib/AppComponent"],
-    function (Component) {
+    ["sap/ui/core/UIComponent"],
+    function (UIComponent) {
         "use strict";
 
-        return Component.extend("com.myapp.mycrudapp.Component", {
+        return UIComponent.extend("com.myapp.mycrudapp.Component", {
             metadata: {
                 manifest: "json"
+            },
+
+            init: function () {
+                UIComponent.prototype.init.apply(this, arguments);
+                this.getRouter().initialize();
             }
         });
     }

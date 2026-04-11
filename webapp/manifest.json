@@ -54,6 +54,12 @@
   },
   "sap.ui5": {
     "flexEnabled": false,
+    "rootView": {
+      "viewName": "com.myapp.mycrudapp.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
     "dependencies": {
       "minUI5Version": "1.145.0",
       "libs": {
@@ -61,9 +67,7 @@
         "sap.ui.core": {},
         "sap.ushell": {},
         "sap.f": {},
-        "sap.ui.comp": {},
-        "sap.ui.generic.app": {},
-        "sap.suite.ui.generic.template": {}
+        "sap.ui.comp": {}
       }
     },
     "contentDensities": {
@@ -80,17 +84,7 @@
         }
       },
       "": {
-        "dataSource": "mainService",
-        "preload": true,
-        "settings": {
-          "useBatch": false,
-          "defaultBindingMode": "TwoWay",
-          "defaultCountMode": "Inline",
-          "refreshAfterChange": false,
-          "metadataUrlParams": {
-            "sap-value-list": "none"
-          }
-        }
+        "type": "sap.ui.model.json.JSONModel"
       },
       "@i18n": {
         "type": "sap.ui.model.resource.ResourceModel",
@@ -116,13 +110,9 @@
       ],
       "targets": {
         "list": {
-          "id": "list",
-          "name": "List",
-          "path": "com.myapp.view",
-          "type": "View",
-          "options": {
-            "settings": {}
-          }
+          "viewType": "XML",
+          "viewName": "List",
+          "viewPath": "com.myapp.mycrudapp.view"
         }
       }
     }
